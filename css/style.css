@@ -1,16 +1,12 @@
 /* COLORES */
 /* FUENTES */
-html,
 body {
-  height: 100%;
-  margin: 0;
-}
-
-body {
-  /* min-height: 20vh; */
   font-family: Arial;
   margin: 0;
   background-color: #510975;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 .header {
@@ -42,7 +38,7 @@ body {
   bottom: -3px;
   width: 0%;
   height: 2px;
-  background: #00bfff;
+  background: #000000;
   transition: width 0.3s ease;
 }
 .header a:hover {
@@ -56,14 +52,14 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  margin-top: auto;
   background-color: #8c6d9c;
   color: #D4B1E7;
   padding: 8px;
 }
 
 .contenedor {
-  padding: 20px;
-  height: 100%;
+  padding: 10px;
 }
 
 .grid_eventos {
